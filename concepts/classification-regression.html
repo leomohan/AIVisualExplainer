@@ -20,8 +20,11 @@
           <a href="supervised-unsupervised.html" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">← Previous</a>
           <a href="../index.html#all-concepts" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">All Concepts</a>
         </div>
-        <a href="neural-network.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-full text-sm font-medium shadow-md transition shadow-indigo-200">
-  <!-- Concept Header -->
+        <a href="neural-network.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-full text-sm font-medium shadow-md transition shadow-indigo-200">Next: Neural Networks →</a>
+      </div>
+    </div>
+  </nav>
+
   <header class="concept-header py-16 lg:py-24 border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center gap-3 mb-4">
@@ -29,80 +32,67 @@
         <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
         <span class="text-slate-500 text-sm">Two Ways to Predict</span>
       </div>
-      <h1 class="text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">
-        Classification vs Regression
-      </h1>
-      <p class="text-lg text-slate-600 max-w-2xl">
-        Sorting things into categories vs. predicting a number.
-      </p>
+      <h1 class="text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">Classification vs Regression</h1>
+      <p class="text-lg text-slate-600 max-w-2xl">Sorting things into categories vs. predicting a number.</p>
     </div>
   </header>
-          Next: Neural Networks →
-        </a>
-      </div>
-    </div>
-  <!-- Main Content -->
+
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-    <!-- Analogy Section -->
     <section class="mb-20">
       <div class="grid lg:grid-cols-2 gap-12 items-start">
         <div>
           <h2 class="text-2xl font-bold text-slate-900 mb-6">Sorting vs. Predicting a Number</h2>
-          <p class="text-slate-600 leading-relaxed mb-6">
-            Both classification and regression are about making predictions. The difference is <strong>what kind of answer</strong> the machine gives.
-          </p>
+          <p class="text-slate-600 leading-relaxed mb-6">Both classification and regression are about making predictions. The difference is <strong>what kind of answer</strong> the machine gives.</p>
           <div class="space-y-6">
             <div class="bg-white p-6 rounded-2xl border border-slate-200">
-              <div class="flex items-start gap-3 mb-3">
-                <span class="w-8 h-8 bg-pink-100 rounded-lg flex items-center justify-center text-pink-600 font-bold text-xs">1</span>
-                <h3 class="text-lg font-bold text-slate-900">Classification</h3>
-              </div>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                The answer is a <strong>category</strong> or <strong>label</strong>. "Is this email spam or not spam?" "Is this picture a cat or a dog?"
-              </p>
+              <div class="flex items-start gap-3 mb-3"><span class="w-8 h-8 bg-pink-100 rounded-lg flex items-center justify-center text-pink-600 font-bold text-xs">1</span><h3 class="text-lg font-bold text-slate-900">Classification</h3></div>
+              <p class="text-sm text-slate-600 leading-relaxed">The answer is a <strong>category</strong> or <strong>label</strong>. "Is this email spam or not spam?" "Is this picture a cat or a dog?"</p>
               <p class="mt-2 text-xs text-pink-600 font-medium"><strong>Examples:</strong> Spam filter, disease diagnosis, image tagging, loan approval (yes/no).</p>
             </div>
             <div class="bg-white p-6 rounded-2xl border border-slate-200">
-              <div class="flex items-start gap-3 mb-3">
-                <span class="w-8 h-8 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600 font-bold text-xs">2</span>
-                <h3 class="text-lg font-bold text-slate-900">Regression</h3>
-              </div>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                The answer is a <strong>number</strong>. "How much will this house sell for?" "What will the temperature be tomorrow?"
-              </p>
+              <div class="flex items-start gap-3 mb-3"><span class="w-8 h-8 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600 font-bold text-xs">2</span><h3 class="text-lg font-bold text-slate-900">Regression</h3></div>
+              <p class="text-sm text-slate-600 leading-relaxed">The answer is a <strong>number</strong>. "How much will this house sell for?" "What will the temperature be tomorrow?"</p>
               <p class="mt-2 text-xs text-orange-600 font-medium"><strong>Examples:</strong> House prices, stock forecasts, delivery time, crop yield.</p>
             </div>
           </div>
         </div>
-
         <div class="flex justify-center">
           <div class="w-full max-w-md">
             <div class="bg-gradient-to-b from-pink-50 to-orange-50 rounded-2xl border border-slate-200 p-6 shadow-sm">
               <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-4">One fruit stand, two questions</h3>
               <div class="space-y-3">
                 <div class="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-100">
-                  <div>
-                    <div class="text-sm font-bold text-pink-700">Classification</div>
-                    <div class="text-xs text-slate-600">"What kind of fruit is this?"</div>
-                  </div>
+                  <div><div class="text-sm font-bold text-pink-700">Classification</div><div class="text-xs text-slate-600">"What kind of fruit is this?"</div></div>
                   <span class="text-pink-500 font-mono text-sm">→ Apple</span>
                 </div>
-    <!-- Interactive Demo: Regression -->
+                <div class="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-100 mt-2">
+                  <div><div class="text-sm font-bold text-orange-700">Regression</div><div class="text-xs text-slate-600">"How much does it weigh?"</div></div>
+                  <span class="text-orange-500 font-mono text-sm">→ 0.3 kg</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="mb-20">
       <div class="text-center mb-10">
         <h2 class="text-2xl font-bold text-slate-900 mb-3">Regression in action: Predicting House Price</h2>
         <p class="text-slate-600 max-w-2xl mx-auto">Each dot is a house. The machine draws a line to predict price from size. Drag to see how the prediction changes.</p>
       </div>
-      <div class="flex flex-col lg:flex-row gap-12 items-center">
+      <div class="flex flex-col lg:flex-row gap-10 items-center">
         <div class="lg:w-1/2">
-          <canvas id="regCanvas" width="360" height="300" class="w-full h-auto block mx-auto bg-white rounded-xl border border-slate-200 shadow-sm"></canvas>
-          <div class="mt-6">
-            <label class="block text-xs font-bold text-slate-500 uppercase tracking-wide mb-2">Line steepness (price per sq ft)</label>
-            <input type="range" id="regSlope" min="50" max="400" value="200" class="w-full accent-orange-600">
-            <div class="flex justify-between mt-2 text-xs text-slate-500">
-              <span>$50/sq ft</span>
-              <span id="slopeVal">$200/sq ft</span>
-              <span>$400/sq ft</span>
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <canvas id="regCanvas" width="360" height="300" class="w-full h-auto block mx-auto bg-white rounded-lg border border-slate-200 shadow-sm"></canvas>
+            <div class="mt-6">
+              <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Line steepness (price per sq ft)</label>
+              <input type="range" id="regSlope" min="50" max="400" value="200" class="w-full accent-orange-600"/>
+              <div class="flex justify-between mt-2 text-xs text-slate-500">
+                <span>$50/sq ft</span>
+                <span id="slopeVal">$200/sq ft</span>
+                <span>$400/sq ft</span>
+              </div>
             </div>
           </div>
         </div>
@@ -123,7 +113,6 @@
       </div>
     </section>
 
-    <!-- Classification visual (static illustration) -->
     <section class="mb-16">
       <div class="text-center mb-10">
         <h2 class="text-2xl font-bold text-slate-900 mb-3">Classification: Drawing a Boundary</h2>
@@ -131,41 +120,17 @@
       </div>
       <div class="flex justify-center">
         <svg viewBox="0 0 400 260" class="w-full max-w-lg h-auto" role="img" aria-label="Classification boundary separating blue and red dots">
-          <!-- background -->
           <rect width="400" height="260" fill="#f8fafc" rx="12"/>
-          <!-- boundary line -->
           <line x1="40" y1="220" x2="360" y2="40" stroke="#6366f1" stroke-width="3" stroke-dasharray="8 4"/>
           <text x="200" y="250" text-anchor="middle" font-size="12" fill="#6366f1" font-weight="600" font-family="'Plus Jakarta Sans', sans-serif">Decision boundary</text>
-          <!-- blue dots (cats) -->
-          <g fill="#3b82f6">
-            <circle cx="90" cy="190" r="7"/><circle cx="110" cy="170" r="7"/>
-            <circle cx="130" cy="200" r="7"/><circle cx="150" cy="160" r="7"/>
-            <circle cx="70" cy="150" r="7"/>
-          </g>
-          <!-- red dots (dogs) -->
-          <g fill="#ef4444">
-            <circle cx="300" cy="90" r="7"/><circle cx="280" cy="110" r="7"/>
-            <circle cx="320" cy="70" r="7"/><circle cx="260" cy="130" r="7"/>
-            <circle cx="340" cy="50" r="7"/>
-          </g>
-          <!-- labels -->
+          <g fill="#3b82f6"><circle cx="90" cy="190" r="7"/><circle cx="110" cy="170" r="7"/><circle cx="130" cy="200" r="7"/><circle cx="150" cy="160" r="7"/><circle cx="70" cy="150" r="7"/></g>
+          <g fill="#ef4444"><circle cx="300" cy="90" r="7"/><circle cx="280" cy="110" r="7"/><circle cx="320" cy="70" r="7"/><circle cx="260" cy="130" r="7"/><circle cx="340" cy="50" r="7"/></g>
           <text x="120" y="130" font-size="12" fill="#1e40af" font-weight="700" font-family="'Plus Jakarta Sans', sans-serif">CATS</text>
           <text x="290" y="30" font-size="12" fill="#b91c1c" font-weight="700" font-family="'Plus Jakarta Sans', sans-serif">DOGS</text>
         </svg>
       </div>
     </section>
-                <div class="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-100 mt-2">
-                  <div>
-                    <div class="text-sm font-bold text-orange-700">Regression</div>
-                    <div class="text-xs text-slate-600">"How much does it weigh?"</div>
-                  </div>
-                  <span class="text-orange-500 font-mono text-sm">→ 0.3 kg</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+
     <div class="mt-16 flex justify-center gap-4">
       <a href="supervised-unsupervised.html" class="bg-white hover:bg-slate-100 text-slate-700 px-6 py-3 rounded-xl font-medium border border-slate-200 transition">← Previous: Supervised vs Unsupervised</a>
       <a href="neural-network.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl font-medium shadow-lg shadow-indigo-200 transition">Next: Neural Networks →</a>
@@ -174,72 +139,41 @@
 
   <script src="../assets/js/app.js"></script>
   <script>
-    // Regression demo: house size vs price
     (function() {
       const canvas = document.getElementById('regCanvas');
       const ctx = canvas.getContext('2d');
       const slopeInput = document.getElementById('regSlope');
       const slopeVal = document.getElementById('slopeVal');
-
-      // Generate house data: size (sq ft) -> price
-      // True relationship: price = 150 * size + noise + base
       const houses = [];
       for (let i = 0; i < 18; i++) {
-        const size = 400 + Math.random() * 1600; // 400-2000 sq ft
+        const size = 400 + Math.random() * 1600;
         const price = 120 * size + 20000 + (Math.random() - 0.5) * 60000;
         houses.push({ size, price });
       }
-
-      // Map data coords to canvas coords
       const pad = 40;
       const w = 360, h = 300;
       const minSize = 300, maxSize = 2100;
       const minPrice = 0, maxPrice = 450000;
-
       function sx(x) { return pad + (x - minSize) / (maxSize - minSize) * (w - 2 * pad); }
       function sy(y) { return h - pad - (y - minPrice) / (maxPrice - minPrice) * (h - 2 * pad); }
-
       function draw() {
         ctx.clearRect(0, 0, w, h);
-        // axes
-        ctx.strokeStyle = '#cbd5e1';
-        ctx.lineWidth = 1;
-        ctx.beginPath();
-        ctx.moveTo(pad, h - pad); ctx.lineTo(pad, pad);
-        ctx.lineTo(w - pad, h - pad);
-        ctx.stroke();
-
-        // slope value
+        ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(pad, h - pad); ctx.lineTo(pad, pad); ctx.lineTo(w - pad, h - pad); ctx.stroke();
         const slope = parseInt(slopeInput.value);
-        slopeVal.textContent = `$${slope}/sq ft`;
-
-        // draw prediction line: price = slope * size (through origin-ish)
-        ctx.beginPath();
-        ctx.strokeStyle = '#ea580c';
-        ctx.lineWidth = 3;
-        const y1 = slope * minSize;
-        const y2 = slope * maxSize;
-        ctx.moveTo(sx(minSize), sy(y1));
-        ctx.lineTo(sx(maxSize), sy(y2));
-        ctx.stroke();
-
-        // draw houses
+        slopeVal.textContent = '$' + slope + '/sq ft';
+        ctx.beginPath(); ctx.strokeStyle = '#ea580c'; ctx.lineWidth = 3;
+        const y1 = slope * minSize; const y2 = slope * maxSize;
+        ctx.moveTo(sx(minSize), sy(y1)); ctx.lineTo(sx(maxSize), sy(y2)); ctx.stroke();
         houses.forEach(house => {
-          ctx.beginPath();
-          ctx.arc(sx(house.size), sy(house.price), 5, 0, Math.PI * 2);
-          ctx.fillStyle = '#f59e0b';
-          ctx.fill();
-          ctx.strokeStyle = '#fff';
-          ctx.lineWidth = 2;
-          ctx.stroke();
+          ctx.beginPath(); ctx.arc(sx(house.size), sy(house.price), 5, 0, Math.PI * 2);
+          ctx.fillStyle = '#f59e0b'; ctx.fill();
+          ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.stroke();
         });
       }
-
       slopeInput.addEventListener('input', draw);
       draw();
     })();
   </script>
 </body>
 </html>
-    </section>
-  </nav>
