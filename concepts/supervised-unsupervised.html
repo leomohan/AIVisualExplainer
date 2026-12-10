@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Supervised vs Unsupervised Learning — AI Visual Explainer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased page-fade">
+  <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="../index.html" class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold">AI</div>
+          <span class="font-bold text-xl text-slate-900 tracking-tight">AI<span class="text-indigo-600">Visual</span>Explainer</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6">
+          <a href="../index.html" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">Home</a>
+          <a href="ai-vs-ml.html" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">← Previous</a>
+          <a href="../index.html#all-concepts" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">All Concepts</a>
+        </div>
+  <!-- Concept Header -->
+  <header class="concept-header py-16 lg:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="text-purple-600 font-bold text-sm">Concept 2 of 6</span>
+        <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
+        <span class="text-slate-500 text-sm">How Machines Learn</span>
+      </div>
+      <h1 class="text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">
+        Supervised vs Unsupervised Learning
+      </h1>
+      <p class="text-lg text-slate-600 max-w-2xl">
+        Do machines learn with a teacher, or by exploring on their own?
+      </p>
+    </div>
+  </header>
+        <a href="classification-regression.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-full text-sm font-medium shadow-md transition shadow-indigo-200">
+          Next: Classification vs Regression →
+        </a>
+      </div>
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Analogy Section -->
+    <section class="mb-20">
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900 mb-6">Learning with a Teacher vs. Exploring Alone</h2>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Imagine you're sorting a basket of fruit you've never seen before.
+          </p>
+          <div class="space-y-6">
+            <div class="bg-white p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-start gap-3 mb-3">
+                <span class="w-8 h-8 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600 font-bold text-xs">1</span>
+                <h3 class="text-lg font-bold text-slate-900">Supervised Learning</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                A teacher shows you each fruit and says "this is an apple," "this is a banana." You learn by example with labels. Next time, you can name a fruit on your own.
+              </p>
+              <p class="mt-2 text-xs text-indigo-600 font-medium"><strong>Example:</strong> Email spam filter trained on emails already marked "spam" or "not spam."</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-start gap-3 mb-3">
+                <span class="w-8 h-8 bg-pink-100 rounded-lg flex items-center justify-center text-pink-600 font-bold text-xs">2</span>
+                <h3 class="text-lg font-bold text-slate-900">Unsupervised Learning</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                No teacher. You just look at the fruit and notice: "these three are red and round," "those two are yellow and curved." You group them by similarity — no names needed.
+              </p>
+              <p class="mt-2 text-xs text-pink-600 font-medium"><strong>Example:</strong> Grouping customers by buying habits without telling the machine what the groups are.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-center">
+          <div class="w-full max-w-md">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+              <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-4">Which one are you?</h3>
+              <div class="space-y-4">
+                <div class="flex items-center gap-3 p-3 bg-indigo-50 rounded-xl border border-indigo-100">
+                  <span class="text-indigo-500">👩‍🏫</span>
+                  <div>
+                    <div class="text-xs font-bold text-indigo-700 uppercase tracking-wider">Supervised</div>
+                    <div class="text-xs text-slate-600">"This is an apple"</div>
+                  </div>
+                </div>
+    <!-- Interactive Demo -->
+    <section class="mb-20">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Try it yourself: Sorting Fruit</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Drag the slider to see how the machine groups the fruit — with or without labels.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="order-2 lg:order-1">
+          <div class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm">
+            <canvas id="fruitCanvas" width="320" height="340" class="w-full h-auto block mx-auto bg-slate-50/50 rounded-xl border border-slate-200"></canvas>
+            <div class="mt-6 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <span class="text-xs text-slate-500">Unsupervised</span>
+                <input type="range" id="modeSlider" min="0" max="1" step="1" value="0" class="accent-indigo-600">
+                <span class="text-xs text-slate-500">Supervised</span>
+              </div>
+              <button id="resetBtn" class="text-xs text-indigo-600 font-medium hover:underline">Reset</button>
+            </div>
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 space-y-4">
+          <div class="bg-indigo-50 p-6 rounded-2xl border border-indigo-100">
+            <h3 class="text-lg font-bold text-indigo-900 mb-2">Supervised (with labels)</h3>
+            <p class="text-sm text-indigo-700 leading-relaxed">Each fruit has a name tag. The machine learns which color+shape goes with which name.</p>
+          </div>
+          <div class="bg-pink-50 p-6 rounded-2xl border border-pink-100">
+            <h3 class="text-lg font-bold text-pink-900 mb-2">Unsupervised (no labels)</h3>
+            <p class="text-sm text-pink-700 leading-relaxed">No name tags. The machine groups fruits that look similar — it doesn't know what they're called.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-slate-200">
+            <h3 class="text-sm font-bold text-slate-900 mb-3 text-uppercase tracking-wide text-slate-500">In real life</h3>
+            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-5">
+              <li>Supervised: spam detection, house price prediction, handwriting recognition</li>
+              <li>Unsupervised: customer segments, anomaly detection, organizing photos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+                <div class="flex items-center gap-3 p-3 bg-pink-50 rounded-xl border border-pink-100">
+                  <span class="text-pink-500">🔍</span>
+                  <div>
+                    <div class="text-xs font-bold text-pink-700 uppercase tracking-wider">Unsupervised</div>
+                    <div class="text-xs text-slate-600">"These look alike"</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="mt-16 flex justify-center gap-4">
+      <a href="ai-vs-ml.html" class="bg-white hover:bg-slate-100 text-slate-700 px-6 py-3 rounded-xl font-medium border border-slate-200 transition">← Previous: AI vs ML</a>
+      <a href="classification-regression.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl font-medium shadow-lg shadow-indigo-200 transition">Next: Classification vs Regression →</a>
+    </div>
+  </main>
+
+  <script src="../assets/js/app.js"></script>
+  <script>
+    // Interactive fruit sorting demo
+    (function() {
+      const canvas = document.getElementById('fruitCanvas');
+      const ctx = canvas.getContext('2d');
+      const slider = document.getElementById('modeSlider');
+      const resetBtn = document.getElementById('resetBtn');
+
+      // Fruit types: {color, shape, label}
+      const types = [
+        { color: '#ef4444', shape: 'circle', label: 'Apple' },   // red circle
+        { color: '#f59e0b', shape: 'circle', label: 'Orange' },  // orange circle
+        { color: '#22c55e', shape: 'rect', label: 'Lime' },      // green square
+        { color: '#3b82f6', shape: 'rect', label: 'Blueberry box' } // blue square
+      ];
+
+      // Generate fruits: x, y, typeIndex
+      let fruits = [];
+      function generateFruits() {
+        fruits = [];
+        for (let t = 0; t < 4; t++) {
+          for (let i = 0; i < 6; i++) {
+            fruits.push({
+              x: 40 + Math.random() * 240,
+              y: 40 + Math.random() * 260,
+              type: t,
+              vx: (Math.random() - 0.5) * 0.5,
+              vy: (Math.random() - 0.5) * 0.5
+            });
+          }
+        }
+      }
+      generateFruits();
+
+      // Cluster centers for unsupervised mode (k-means-ish)
+      let centers = [];
+
+      function initCenters() {
+        centers = [];
+        for (let i = 0; i < 4; i++) {
+          centers.push({ x: 60 + i * 70 + Math.random() * 40, y: 60 + Math.random() * 220 });
+        }
+      }
+      initCenters();
+
+      function assignClusters() {
+        fruits.forEach(f => {
+          let best = 0, bestD = Infinity;
+          centers.forEach((c, i) => {
+            const d = Math.hypot(f.x - c.x, f.y - c.y);
+            if (d < bestD) { bestD = d; best = i; }
+          });
+          f.cluster = best;
+        });
+      }
+
+      function updateCenters() {
+        const sums = centers.map(() => ({ x: 0, y: 0, n: 0 }));
+        fruits.forEach(f => {
+          sums[f.cluster].x += f.x;
+          sums[f.cluster].y += f.y;
+          sums[f.cluster].n += 1;
+        });
+        centers = centers.map((c, i) => {
+          if (sums[i].n === 0) return c;
+          return { x: sums[i].x / sums[i].n, y: sums[i].y / sums[i].n };
+        });
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        const mode = parseInt(slider.value); // 0 = unsupervised, 1 = supervised
+
+        // Draw cluster centers (unsupervised)
+        if (mode === 0) {
+          centers.forEach((c, i) => {
+            ctx.beginPath();
+            ctx.arc(c.x, c.y, 6, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(0,0,0,0.15)';
+            ctx.fill();
+            ctx.strokeStyle = '#94a3b8';
+            ctx.stroke();
+          });
+        }
+
+        // Draw fruits
+        fruits.forEach(f => {
+          ctx.save();
+          ctx.translate(f.x, f.y);
+          ctx.beginPath();
+          const t = types[f.type];
+          if (t.shape === 'circle') {
+            ctx.arc(0, 0, 10, 0, Math.PI * 2);
+          } else {
+            ctx.rect(-10, -10, 20, 20);
+          }
+          // Fill color: in supervised mode use true type color; unsupervised use cluster color
+          if (mode === 1) {
+            ctx.fillStyle = t.color;
+          } else {
+            const clusterColors = ['#ef4444', '#f59e0b', '#22c55e', '#3b82f6'];
+            ctx.fillStyle = clusterColors[f.cluster];
+          }
+          ctx.fill();
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+          ctx.restore();
+        });
+      }
+
+      function step() {
+        if (slider.value == '0') {
+          assignClusters();
+          updateCenters();
+        }
+        draw();
+        requestAnimationFrame(step);
+      }
+
+      slider.addEventListener('input', () => {
+        if (slider.value == '1') initCenters(); // reset centers when switching
+        draw();
+      });
+      resetBtn.addEventListener('click', () => {
+        generateFruits();
+        initCenters();
+        draw();
+      });
+
+      step();
+    })();
+  </script>
+</body>
+</html>
+    </div>
+  </nav>

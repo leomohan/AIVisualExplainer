@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>How Training Works — AI Visual Explainer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased page-fade">
+  <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="../index.html" class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold">AI</div>
+          <span class="font-bold text-xl text-slate-900 tracking-tight">AI<span class="text-indigo-600">Visual</span>Explainer</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6">
+          <a href="neural-network.html" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">← Previous</a>
+          <a href="../index.html#all-concepts" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">All Concepts</a>
+        </div>
+        <a href="bias.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-full text-sm font-medium shadow-md transition shadow-indigo-200">
+  <!-- Concept Header -->
+  <header class="concept-header py-16 lg:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="text-orange-600 font-bold text-sm">Concept 5 of 6</span>
+        <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
+        <span class="text-slate-500 text-sm">Practice Makes Perfect</span>
+      </div>
+      <h1 class="text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">
+        How Training Works
+      </h1>
+      <p class="text-lg text-slate-600 max-w-2xl">
+        Machines learn by trying, failing, and trying again — until they get it right.
+      </p>
+    </div>
+  </header>
+          Next: AI Bias →
+        </a>
+      </div>
+    </div>
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Analogy Section -->
+    <section class="mb-20">
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900 mb-6">Learning to Throw a Ball in a Basket</h2>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Imagine you're learning to throw a ball into a basket. You've never done it before.
+          </p>
+          <div class="space-y-6">
+            <div class="bg-white p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-start gap-3 mb-3">
+                <span class="w-8 h-8 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600 font-bold text-xs">1</span>
+                <h3 class="text-lg font-bold text-slate-900">First try</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">You throw too hard. The ball bounces out. You made an error.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-start gap-3 mb-3">
+                <span class="w-8 h-8 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600 font-bold text-xs">2</span>
+                <h3 class="text-lg font-bold text-slate-900">Adjust</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">Next time you throw a little softer. The error gets smaller.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-start gap-3 mb-3">
+                <span class="w-8 h-8 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600 font-bold text-xs">3</span>
+                <h3 class="text-lg font-bold text-slate-900">Repeat many times</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">Each throw, you adjust based on how far off you were. Soon you're making every shot.</p>
+            </div>
+          </div>
+          <p class="mt-6 text-xs text-slate-500 font-medium">That's training: try → measure error → adjust → repeat.</p>
+        </div>
+
+        <div class="flex justify-center">
+          <div class="w-full max-w-md">
+            <div class="bg-orange-50 rounded-2xl border border-orange-100 p-6 shadow-sm">
+              <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-4">Key ideas</h3>
+              <ul class="text-sm text-orange-700 space-y-2 list-disc pl-5">
+                <li><strong>Epoch:</strong> One full pass through all the examples</li>
+                <li><strong>Loss:</strong> A score for how wrong the model is (lower = better)</li>
+                <li><strong>Learning rate:</strong> How big each adjustment is</li>
+              </ul>
+            </div>
+    <!-- Interactive Demo: Training Curve -->
+    <section class="mb-20">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Watch the Error Go Down</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">As the model trains over epochs, its loss (error) drops. Adjust the learning rate to see how fast it learns.</p>
+      </div>
+      <div class="flex flex-col lg:flex-row gap-10 items-center">
+        <div class="lg:w-1/2">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <canvas id="trainCanvas" width="420" height="300" class="w-full h-auto block mx-auto bg-white rounded-lg border border-slate-200"></canvas>
+            <div class="mt-6 flex items-center gap-4">
+              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Learning rate:</span>
+              <input type="range" id="lrSlider" min="1" max="20" value="8" class="flex-1 accent-orange-600">
+              <span id="lrVal" class="text-xs font-mono font-bold text-orange-700 w-12 text-right">0.8</span>
+            </div>
+            <div class="flex justify-center mt-4">
+              <button id="trainBtn" class="bg-orange-600 hover:bg-orange-700 text-white px-5 py-2 rounded-xl text-sm font-medium shadow-md transition shadow-orange-200">Train for 50 epochs</button>
+            </div>
+          </div>
+        </div>
+        <div class="lg:w-1/2 space-y-4">
+          <div class="bg-white p-6 rounded-2xl border border-slate-200">
+            <h3 class="text-sm font-bold text-slate-900 mb-3 text-uppercase tracking-wide text-slate-500">What the chart shows</h3>
+            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-5">
+              <li><strong>Y-axis:</strong> Loss (error). Lower is better.</li>
+              <li><strong>X-axis:</strong> Epochs (rounds of practice).</li>
+              <li>The curve gets flatter as the model stops improving much.</li>
+            </ul>
+          </div>
+          <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+            <h3 class="text-sm font-bold text-slate-900 mb-3 text-uppercase tracking-wide text-slate-500">Learning rate tips</h3>
+            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-5">
+              <li>Too low = learning is slow</li>
+              <li>Too high = the model overshoots and may never settle</li>
+              <li>Just right = steady, fast improvement</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+          </div>
+        </div>
+      </div>
+    <div class="mt-16 flex justify-center gap-4">
+      <a href="neural-network.html" class="bg-white hover:bg-slate-100 text-slate-700 px-6 py-3 rounded-xl font-medium border border-slate-200 transition">← Previous: Neural Networks</a>
+      <a href="bias.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl font-medium shadow-lg shadow-indigo-200 transition">Next: AI Bias →</a>
+    </div>
+  </main>
+
+  <script src="../assets/js/app.js"></script>
+  <script>
+    // Training curve demo: loss decreases over epochs
+    (function() {
+      const canvas = document.getElementById('trainCanvas');
+      const ctx = canvas.getContext('2d');
+      const lrSlider = document.getElementById('lrSlider');
+      const lrVal = document.getElementById('lrVal');
+      const trainBtn = document.getElementById('trainBtn');
+
+      const w = 420, h = 300;
+      const pad = 45;
+      let loss = 1.0; // starting loss
+      let history = [loss];
+      let animating = false;
+
+      function simulateEpoch(lr) {
+        // Exponential decay with noise; higher lr = faster decay but possible overshoot
+        const decay = 0.06 * lr;
+        loss = loss * Math.exp(-decay) + (Math.random() - 0.5) * 0.015 * lr;
+        if (loss < 0.02) loss = 0.02;
+        history.push(loss);
+        if (history.length > 100) history.shift();
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+
+        // axes
+        ctx.strokeStyle = '#cbd5e1';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(pad, h - pad); ctx.lineTo(pad, pad);
+        ctx.lineTo(w - 10, h - pad);
+        ctx.stroke();
+
+        // labels
+        ctx.fillStyle = '#64748b';
+        ctx.font = '10px Plus Jakarta Sans';
+        ctx.fillText('Loss', pad - 30, pad - 5);
+        ctx.fillText('Epochs', w - 40, h - 5);
+
+        // grid lines
+        ctx.strokeStyle = '#f1f5f9';
+        ctx.lineWidth = 1;
+        for (let i = 1; i <= 4; i++) {
+          const y = h - pad - (i / 4) * (h - 2 * pad);
+          ctx.beginPath(); ctx.moveTo(pad, y); ctx.lineTo(w - 10, y); ctx.stroke();
+        }
+
+        // draw loss curve
+        if (history.length > 1) {
+          ctx.beginPath();
+          ctx.strokeStyle = '#ea580c';
+          ctx.lineWidth = 2.5;
+          const maxH = Math.max(...history);
+          const minH = Math.min(...history);
+          history.forEach((v, i) => {
+            const x = pad + (i / Math.max(1, history.length - 1)) * (w - pad - 20);
+            const y = h - pad - ((v - 0.02) / Math.max(1, (maxH - 0.02))) * (h - 2 * pad);
+            if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+          });
+          ctx.stroke();
+          // dots at each epoch
+          history.forEach((v, i) => {
+            const x = pad + (i / Math.max(1, history.length - 1)) * (w - pad - 20);
+            const y = h - pad - ((v - 0.02) / Math.max(1, (Math.max(...history) - 0.02))) * (h - 2 * pad);
+            ctx.beginPath(); ctx.arc(x, y, 2, 0, Math.PI * 2);
+            ctx.fillStyle = '#ea580c'; ctx.fill();
+          });
+        }
+      }
+
+      function train() {
+        if (animating) return;
+        animating = true;
+        trainBtn.disabled = true;
+        trainBtn.textContent = 'Training…';
+        const lr = parseInt(lrSlider.value) / 10;
+        loss = 1.0;
+        history = [loss];
+        let epoch = 0;
+        const total = 60;
+        const tick = setInterval(() => {
+          simulateEpoch(lr);
+          epoch++;
+          draw();
+          lrVal.textContent = lr.toFixed(1);
+          if (epoch >= total) {
+            clearInterval(tick);
+            animating = false;
+            trainBtn.disabled = false;
+            trainBtn.textContent = 'Train for 50 epochs';
+          }
+        }, 40);
+      }
+
+      lrSlider.addEventListener('input', () => {
+        lrVal.textContent = (parseInt(lrSlider.value) / 10).toFixed(1);
+        if (!animating) { loss = 1.0; history = [loss]; draw(); }
+      });
+      trainBtn.addEventListener('click', train);
+
+      draw();
+    })();
+  </script>
+</body>
+</html>
+    </section>
+  </nav>

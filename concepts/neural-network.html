@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neural Networks — AI Visual Explainer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased page-fade">
+  <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="../index.html" class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold">AI</div>
+          <span class="font-bold text-xl text-slate-900 tracking-tight">AI<span class="text-indigo-600">Visual</span>Explainer</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6">
+          <a href="classification-regression.html" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">← Previous</a>
+          <a href="../index.html#all-concepts" class="text-sm font-medium text-slate-600 hover:text-indigo-600 transition">All Concepts</a>
+        </div>
+        <a href="training.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-full text-sm font-medium shadow-md transition shadow-indigo-200">
+  <!-- Concept Header -->
+  <header class="concept-header py-16 lg:py-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="text-blue-600 font-bold text-sm">Concept 4 of 6</span>
+        <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
+        <span class="text-slate-500 text-sm">Inside the "Brain"</span>
+      </div>
+      <h1 class="text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">
+        Neural Networks
+      </h1>
+      <p class="text-lg text-slate-600 max-w-2xl">
+        How artificial neurons connect and fire — like a team passing notes to make a decision.
+      </p>
+    </div>
+  </header>
+          Next: How Training Works →
+        </a>
+      </div>
+    </div>
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Analogy Section -->
+    <section class="mb-20">
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900 mb-6">The Team Passing Notes</h2>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Imagine a team of people deciding whether to go on a picnic. Each person looks at one piece of information — the weather, the cost, how tired they are — and votes. Their votes get combined, and if enough people say "yes," the group goes.
+          </p>
+          <div class="space-y-6">
+            <div class="bg-white p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-start gap-3 mb-3">
+                <span class="w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 font-bold text-xs">1</span>
+                <h3 class="text-lg font-bold text-slate-900">Neurons</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Each person is a "neuron." They receive inputs, do a simple calculation, and pass their answer forward.
+              </p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-start gap-3 mb-3">
+                <span class="w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 font-bold text-xs">2</span>
+                <h3 class="text-lg font-bold text-slate-900">Connections (Weights)</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Some opinions matter more than others. A strong connection = a trusted friend. The network adjusts these until it gets good at deciding.
+              </p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-200">
+              <div class="flex items-start gap-3 mb-3">
+                <span class="w-8 h-8 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 font-bold text-xs">3</span>
+                <h3 class="text-lg font-bold text-slate-900">Layers</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Input layer (the facts) → hidden layers (the discussion) → output layer (the decision: picnic or not).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-center">
+    <!-- Interactive Demo: Neural Network -->
+    <section class="mb-20">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Play with a Tiny Neural Network</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Adjust the inputs (weather, cost). Watch signals flow through the network to a decision.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="order-2 lg:order-1">
+          <div class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm">
+            <canvas id="nnCanvas" width="560" height="340" class="w-full h-auto block mx-auto bg-slate-50/40 rounded-xl border border-slate-200"></canvas>
+            <div class="mt-8 grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Weather (nice?)</label>
+                <input type="range" id="nnInput1" min="0" max="1" step="0.1" value="0.8" class="w-full accent-indigo-600">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Cost (cheap?)</label>
+                <input type="range" id="nnInput2" min="0" max="1" step="0.1" value="0.3" class="w-full accent-indigo-600">
+              </div>
+            </div>
+            <div class="mt-6 flex items-center justify-between">
+              <span class="text-xs font-bold text-slate-700">Network decision:</span>
+              <span id="nnOutput" class="text-xs font-mono font-bold px-3 py-1 rounded bg-indigo-100 text-indigo-700">--</span>
+            </div>
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 space-y-4">
+          <div class="bg-blue-50 p-6 rounded-2xl border border-blue-100">
+            <h3 class="text-lg font-bold text-blue-900 mb-2">What you're seeing</h3>
+            <p class="text-sm text-blue-700 leading-relaxed">Each circle is a neuron. Lines are connections. Brighter lines = stronger signal. The output neuron decides "picnic" or "no picnic."</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-slate-200">
+            <h3 class="text-sm font-bold text-slate-900 mb-3 text-uppercase tracking-wide text-slate-500">How signals move</h3>
+            <ol class="text-sm text-slate-600 space-y-2 list-decimal pl-5">
+              <li>Input neurons receive your settings</li>
+              <li>Each hidden neuron combines inputs using its connection weights</li>
+              <li>If the combined signal is strong enough, the neuron "fires"</li>
+              <li>The output neuron combines hidden signals into a final yes/no</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+          <div class="w-full max-w-md bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <h3 class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-4">Layers at a glance</h3>
+            <div class="space-y-3 text-sm">
+              <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100">
+                <div class="w-6 h-6 rounded-full bg-indigo-600 flex items-center justify-center text-white text-[10px]">IN</div>
+                <div class="text-slate-700">Input layer</div>
+                <div class="ml-auto text-xs text-slate-400">Weather, cost, mood</div>
+              </div>
+              <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100">
+                <div class="w-6 h-6 rounded-full bg-purple-600 flex items-center justify-center text-white text-[10px]">H</div>
+                <div class="text-slate-700">Hidden layer(s)</div>
+                <div class="ml-auto text-xs text-slate-400">Weighing each factor</div>
+              </div>
+              <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100">
+                <div class="w-6 h-6 rounded-full bg-pink-600 flex items-center justify-center text-white text-[10px]">OUT</div>
+                <div class="text-slate-700">Output layer</div>
+                <div class="ml-auto text-xs text-slate-400">Yes / No decision</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    <div class="mt-16 flex justify-center gap-4">
+      <a href="classification-regression.html" class="bg-white hover:bg-slate-100 text-slate-700 px-6 py-3 rounded-xl font-medium border border-slate-200 transition">← Previous: Classification vs Regression</a>
+      <a href="training.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-xl font-medium shadow-lg shadow-indigo-200 transition">Next: How Training Works →</a>
+    </div>
+  </main>
+
+  <script src="../assets/js/app.js"></script>
+  <script>
+    // Tiny neural network visualization
+    (function() {
+      const canvas = document.getElementById('nnCanvas');
+      const ctx = canvas.getContext('2d');
+      const in1 = document.getElementById('nnInput1');
+      const in2 = document.getElementById('nnInput2');
+      const outEl = document.getElementById('nnOutput');
+
+      // Network layout: input(2), hidden(3), output(1)
+      const layers = [
+        [{x: 60, y: 110}, {x: 60, y: 230}],        // input
+        [{x: 260, y: 60}, {x: 260, y: 170}, {x: 260, y: 280}], // hidden
+        [{x: 460, y: 170}]                           // output
+      ];
+
+      // Fixed weights (input->hidden 2x3, hidden->output 3x1)
+      const w1 = [
+        [0.9, -0.4, 0.2],   // from input0
+        [0.3, 0.8, -0.6]    // from input1
+      ];
+      const w2 = [0.7, 0.5, -0.3]; // hidden -> output
+
+      function sigmoid(x) { return 1 / (1 + Math.exp(-x)); }
+
+      function compute() {
+        const i1 = parseFloat(in1.value);
+        const i2 = parseFloat(in2.value);
+        const inputs = [i1, i2];
+
+        // hidden activations
+        const hidden = layers[1].map((_, j) => {
+          let sum = 0;
+          for (let i = 0; i < 2; i++) sum += inputs[i] * w1[i][j];
+          return sigmoid(sum);
+        });
+
+        // output activation
+        let outSum = 0;
+        for (let j = 0; j < 3; j++) outSum += hidden[j] * w2[j];
+        const output = sigmoid(outSum);
+
+        return { inputs, hidden, output };
+      }
+
+      function draw() {
+        const { inputs, hidden, output } = compute();
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // draw connections input->hidden
+        for (let i = 0; i < 2; i++) {
+          for (let j = 0; j < 3; j++) {
+            const from = layers[0][i];
+            const to = layers[1][j];
+            const strength = Math.abs(inputs[i] * w1[i][j]);
+            ctx.beginPath();
+            ctx.moveTo(from.x + 14, from.y);
+            ctx.lineTo(to.x - 14, to.y);
+            ctx.strokeStyle = `rgba(99, 102, 241, ${0.2 + 0.6 * strength})`;
+            ctx.lineWidth = 1 + 3 * strength;
+            ctx.stroke();
+          }
+        }
+        // draw connections hidden->output
+        for (let j = 0; j < 3; j++) {
+          const from = layers[1][j];
+          const to = layers[2][0];
+          const strength = Math.abs(hidden[j] * w2[j]);
+          ctx.beginPath();
+          ctx.moveTo(from.x + 14, from.y);
+          ctx.lineTo(to.x - 14, to.y);
+          ctx.strokeStyle = `rgba(99, 102, 241, ${0.2 + 0.6 * strength})`;
+          ctx.lineWidth = 1 + 3 * strength;
+          ctx.stroke();
+        }
+
+        // draw neurons
+        function drawNeuron(layerIdx, neuronIdx, value, isOutput) {
+          const n = layers[layerIdx][neuronIdx];
+          const glow = 10 + 12 * value;
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, 14, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(99, 102, 241, ${0.15 + 0.5 * value})`;
+          ctx.fill();
+          ctx.strokeStyle = `#6366f1`;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+          // inner pulse
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, 6 + 4 * value, 0, Math.PI * 2);
+          ctx.fillStyle = `#6366f1`;
+          ctx.fill();
+        }
+
+        for (let i = 0; i < 2; i++) drawNeuron(0, i, inputs[i], false);
+        for (let j = 0; j < 3; j++) drawNeuron(1, j, hidden[j], false);
+        drawNeuron(2, 0, output, true);
+
+        // output text
+        outEl.textContent = output > 0.5 ? 'Yes — go on a picnic 🌤️' : 'No — stay home 🏠';
+        outEl.className = output > 0.5
+          ? 'text-xs font-mono font-bold px-3 py-1 rounded bg-green-100 text-green-700'
+          : 'text-xs font-mono font-bold px-3 py-1 rounded bg-rose-100 text-rose-700';
+      }
+
+      [in1, in2].forEach(el => el.addEventListener('input', draw));
+      draw();
+    })();
+  </script>
+</body>
+</html>
+    </section>
+  </nav>
